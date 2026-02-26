@@ -1,0 +1,11 @@
+=== DATA PREPARATION NODE ===
+Started: 2026-02-25 21:02:39
+Problem: Predict customer churn based on usage patterns
+Target: Churn
+
+Loaded: (10, 6)
+Columns: ['Customer ID', '  Customer Age  ', 'Monthly$Charges', 'Total_Revenue', 'City', 'Churn']
+Nulls: ['  Customer Age  ', 'Monthly$Charges', 'City']
+
+
+FATAL: Failed: Missing required key(s) {'remaining_steps', 'messages'} in state_schema
